@@ -1,0 +1,20 @@
+{
+  "name": "pytest_subtests",
+  "package": "pytest-subtests",
+  "version": "1.0.0",
+  "title": "مكتبة pytest_subtests — مكتبة pytest_subtests للغة APL للغة APL",
+  "description": "مكتبة pytest_subtests للغة APL. كلمات عربية للغة APL تلف حزمة pytest_subtests.",
+  "entry": "pytest_subtests_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pytest-subtests"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pytest_subtests"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_subtests"
+}
